@@ -4,7 +4,7 @@
 
 ### 💜 Computer Science Engineering Graduate | Aspiring Software Developer
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=A78BFA&center=true&vCenter=true&width=600&lines=Welcome+to+my+GitHub!;Python;Building+projects+and+learning+every+day!" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=A78BFA&center=true&vCenter=true&width=600&lines=Welcome+to+my+GitHub!;Building+projects+and+learning+every+day!" />
 
 </div>
 
