@@ -4,7 +4,7 @@
 
 ### 💜 Computer Science Engineering Graduate | Aspiring Software Developer
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=A78BFA&center=true&vCenter=true&width=600&lines=Welcome+to+my+GitHub!;Python+%7C+Java+%7C+JavaScript;Building+projects+and+learning+every+day!" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=A78BFA&center=true&vCenter=true&width=600&lines=Welcome+to+my+GitHub!;Python;Building+projects+and+learning+every+day!" />
 
 </div>
 
@@ -47,16 +47,23 @@ A project designed to help students organize their study activities.
 
 ---
 
-## 💼 Internship Experience
+### 💼 Internship & Training Experience
 
-### 1. Machine Learning & Applied AI
-**IBM SkillsBuild – Internship Program 2026**
+**Python Full Stack Development with Generative AI**  
+QIS Academy – Quest Innovative Solutions Pvt. Ltd., Kannur
+
+- Currently pursuing a 6-month training program in Python Full Stack Development with Generative AI.
+- Learning Python, Django, Flask, HTML, CSS and database management.
+- Exploring Generative AI, Prompt Engineering and OpenAI API integration.
+
+**Machine Learning & Applied AI**  
+IBM SkillsBuild – Internship Program 2026
 
 - Completed a 6-week internship in AI/ML.
-- Explored core machine learning concepts and real-world applications.
+- Explored machine learning concepts and real-world applications.
 
-### 2. Full Stack Web Development
-**Edufyi Tech Solutions**
+**Full Stack Web Development**  
+Edufyi Tech Solutions
 
 - Completed a 2-month internship.
 - Developed an E-Commerce Web Application.
