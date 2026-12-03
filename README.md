@@ -86,12 +86,18 @@ Edufyi Tech Solutions
 ## 🌐 Connect With Me
 
 <p align="center">
-<a href="https://github.com/Akshara-gif">
-<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
-</a>
+  <a href="mailto:aksharakvanil20@gmail.com">
+    📧 Email
+  </a>
+  |
+  <a href="https://www.linkedin.com/in/akshara-k-v-b53b42378">
+    💼 LinkedIn
+  </a>
+  |
+  <a href="https://github.com/Akshara-gif">
+    🐙 GitHub
+  </a>
 </p>
-
----
 
 <div align="center">
 
